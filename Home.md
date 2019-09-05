@@ -1,0 +1,1 @@
+How to get IP via DNS: https://code.blogs.iiidefix.net/posts/get-public-ip-using-dns/
